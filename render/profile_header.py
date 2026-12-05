@@ -9,7 +9,9 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
-RENDER = Image.open(ROOT / "assets/avatar.png").convert("RGB")
+# The headers place the render at 512 px; the 1024 px avatar is resampled
+# with Pillow's standard Lanczos filter.
+RENDER = Image.open(ROOT / "assets/avatar.png").convert("RGB").resize((512, 512), Image.LANCZOS)
 FONT_ROOT = Path("/usr/share/fonts/truetype")
 
 
