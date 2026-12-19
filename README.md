@@ -27,8 +27,11 @@ The production code is private, so these are write-ups.
 
 #### Experiments
 
-Smaller projects and research, from a RISC-V core and a chip layout to apps and browser games. Each has a page on
+Smaller projects and research, from a data pipeline, a RISC-V core and a chip layout to apps and browser games. Most have a page on
 [evolvetech.dev/experiments](https://www.evolvetech.dev/experiments/).
+
+**Data pipelines**
+- [trialslink](https://github.com/anthony-firn/trialslink): links ClinicalTrials.gov trials to the PubMed papers that report them, with provenance on every row and a confidence tier and reason on every link; Parquet tables queried with DuckDB.
 
 **Hardware and chip design**
 - [firn-rv32i](https://github.com/anthony-firn/firn-rv32i): a small RISC-V RV32I core in Verilog: riscv-formal 52 of 52, 14 injected bugs caught, rv32ui 42 of 42, and FPGA place and route.
