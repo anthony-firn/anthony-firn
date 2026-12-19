@@ -48,12 +48,10 @@ Smaller projects and research, from a RISC-V core and a chip layout to apps and 
 
 **Simulation and research**
 - [Retirement Research](https://github.com/anthony-firn/retirement-research): a simulation engine that compares retirement withdrawal strategies by spendable income after tax and by how often they break.
-- [Symmetry Forge](https://github.com/anthony-firn/symmetry-forge): an experimental Python toolkit for graph automorphisms and combinatorial designs, running live in the browser.
 - [Emergence](https://github.com/anthony-firn/emergence): uses model validity and error claims to choose how much physics a simulation or engineering design needs, and links design domains into one solved model in the browser.
 
 **Games**
 - [Emberwake](https://github.com/anthony-firn/emberwake): a 3D action roguelike made with Godot and Blender, playable in the browser.
-- [Pulse Pop](https://github.com/anthony-firn/pulse-pop): a quick touch game built with Expo and React Native for iPhone, Android and the web.
 
 #### How I build
 
