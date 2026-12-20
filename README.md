@@ -27,7 +27,7 @@ The production code is private, so these are write-ups.
 
 #### Experiments
 
-Smaller projects and research, from a data pipeline, a RISC-V core and a chip layout to apps and browser games. Most have a page on
+Smaller projects and research, from a data pipeline, a RISC-V core and a chip layout to developer tools and apps. Most have a page on
 [evolvetech.dev/experiments](https://www.evolvetech.dev/experiments/).
 
 **Data pipelines**
@@ -47,14 +47,6 @@ Smaller projects and research, from a data pipeline, a RISC-V core and a chip la
 - [Evolve Health](https://github.com/anthony-firn/evolve-health): free, open-source health records for you, your family and your pets, encrypted on your device. [Try it](https://www.evolvetech.dev/play/evolve-health/)
 - [Open Case Law](https://www.evolvetech.dev/projects/open-case-law/): search U.S. case law, save exact passages with their sources, and keep evidence notebooks, in the browser or with a Python CLI.
 - [Evolve Jobs](https://github.com/anthony-firn/evolve-jobs): checks that a job posting is still listed, and searches employer boards and the Hacker News hiring thread against a pay floor and other rules. Matches are ranked by pay and by the impact of the work. An optional extension fills standard Lever forms, then stops so you can check every answer; nothing is sent until you click Submit.
-- [Fairground](https://github.com/anthony-firn/fairground): a social network with no company in the middle: posts live on relays anyone can run, an AI on your own device ranks the feed, and creators are paid directly, wallet to wallet. Reading and posting need no sign-up and no money. [Try it](https://www.evolvetech.dev/play/fairground/)
-
-**Simulation and research**
-- [Retirement Research](https://github.com/anthony-firn/retirement-research): a simulation engine that compares retirement withdrawal strategies by spendable income after tax and by how often they break.
-- [Emergence](https://github.com/anthony-firn/emergence): uses model validity and error claims to choose how much physics a simulation or engineering design needs, and links design domains into one solved model in the browser.
-
-**Games**
-- [Emberwake](https://github.com/anthony-firn/emberwake): a 3D action roguelike made with Godot and Blender, playable in the browser.
 
 #### How I build
 
