@@ -1,4 +1,4 @@
-### Anthony Firn - Lead Software Engineer
+### Anthony Firn - Lead Engineer
 
 I build and run data platforms and developer tools. I'm lead engineer at **True Native Media**, a podcast advertising
 company. I built and run its campaign platform: Airtable-Firestore-BigQuery syncs, daily Cloud Run data jobs and the
